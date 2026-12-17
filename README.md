@@ -1,19 +1,26 @@
-# Rosewood Theme
+<p align="center">
+  <img src="images/rosewood-theme-icon.png" width="80" />
+  <h2 align="center">Rosewood Theme</h2>
+</p>
 
-*A color theme built on one semantic role structure for syntax highlighting, with touches of woodsmoke, fireside amber, and spruce shadow.*
+<p align="center">A color theme built on one semantic role structure for syntax highlighting, with touches of woodsmoke, fireside amber, and spruce shadow.</p>
+
+<p align="center">
+  <a href="https://marketplace.visualstudio.com/items?itemName=rosewood-theme.rosewood-theme">Marketplace</a>
+  ·
+  <a href="#variants">Variants</a>
+  ·
+  <a href="#install">Install</a>
+  ·
+  <a href="https://github.com/Rosewood-Theme/rosewood-theme">Head Repo</a>
+</p>
 
 This theme uses **sparse strong color to highlight what is actually meaningful**:
 - function definitions, function calls, class names, and constants are highlighted;
-- variables, attributes, and parameters are white-ish (the equivalent of plain text);
+- variables, attributes, and parameters are neutral (the equivalent of plain text);
 - code keywords, code "punctuation," and comments recede visually.
 
-In particular, major consideration was given to **grouping "like" syntax together into color families**:
-- `function` family (bright) — function names and calls; also the primary UI accent
-- `class` family (bright) — class/type names; also the secondary UI accent
-- `keyword` family (muted) — language keywords and code "punctuation"
-- `constant` family (muted) — numbers, strings, booleans, enum values
-- `variable` family (neutral) - variables, attributes, and parameters
-- `comments` family (neutral) - comments and line numbers; also the UI background
+Visit our [theme repo](https://github.com/Rosewood-Theme/rosewood-theme) to read more about the rationale behind this color theme, the full semantic color role structure, and a guide for porting this palette to another editor.
 
 ## Variants
 
@@ -40,10 +47,6 @@ In particular, major consideration was given to **grouping "like" syntax togethe
 1. Open the Extensions view in VS Code (`Cmd+Shift+X` / `Ctrl+Shift+X`).
 2. Search for **Rosewood Theme** and install it.
 3. Open `Preferences: Color Theme` (`Cmd+K Cmd+T` / `Ctrl+K Ctrl+T`) and pick a variant.
-
-## Why this theme looks the way it does
-
-The design rationale, the full 14-role color structure, and a guide for porting this palette to another editor all live in the [head repo](https://github.com/Rosewood-Theme/rosewood-theme) — this repo is just the VS Code build of it.
 
 ## Developing
 
