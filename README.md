@@ -36,10 +36,10 @@ The design rationale, the full 14-role color structure, and a guide for porting 
 
 ## Developing
 
+The theme JSON in `themes/*-color-theme.json` is generated, not hand-edited — the palette (`pinecone.config.js`) and the build/watch commands live in the [head repo](https://github.com/Rosewood-Theme/rosewood-theme), which writes its output here. To regenerate, clone that repo as a sibling directory and follow its "Generating a theme" instructions, pointed at this repo's `themes/` folder.
+
 ```sh
 npm install
-npm run build    # generate all theme JSON files from pinecone.config.js
-npm run watch    # rebuild automatically on save
 npm run preview  # serve the live preview tool at localhost:5500/preview/
 ```
 

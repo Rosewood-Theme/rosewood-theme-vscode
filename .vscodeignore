@@ -1,5 +1,4 @@
 ## Dev tooling / generator — not needed by the installed extension.
-pinecone.config.js
 themes/_pinecone-color-theme.json
 preview/**
 

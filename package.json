@@ -50,13 +50,9 @@
 		]
 	},
 	"scripts": {
-		"build": "pinecone && prettier --write themes",
-		"watch": "pinecone --watch",
 		"preview": "serve -l 5500 ."
 	},
 	"devDependencies": {
-		"pinecone-cli": "^4.0.1",
-		"prettier": "^3.3.0",
 		"serve": "^14.2.0"
 	}
 }
