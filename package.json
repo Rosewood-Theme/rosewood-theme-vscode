@@ -2,7 +2,7 @@
 	"name": "rosewood-theme",
 	"displayName": "Rosewood Theme",
 	"description": "A color theme built on one semantic role structure for syntax highlighting, with touches of woodsmoke, fireside amber, and spruce shadow.",
-	"version": "0.0.2",
+	"version": "0.0.3",
 	"publisher": "rosewood-theme",
 	"license": "MIT",
 	"icon": "images/rosewood-theme-icon.png",
