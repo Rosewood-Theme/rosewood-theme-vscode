@@ -1,6 +1,5 @@
 ## Dev tooling / generator — not needed by the installed extension.
 themes/_pinecone-color-theme.json
-preview/**
 
 ## Editor/OS cruft.
 .claude/**
@@ -9,7 +8,3 @@ preview/**
 CLAUDE.md
 .gitignore
 .vscodeignore
-
-## npm bookkeeping — devDependencies aren't needed at runtime.
-node_modules/**
-package-lock.json

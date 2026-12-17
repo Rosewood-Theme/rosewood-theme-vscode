@@ -48,11 +48,5 @@
 				"path": "./themes/maple-color-theme.json"
 			}
 		]
-	},
-	"scripts": {
-		"preview": "serve -l 5500 ."
-	},
-	"devDependencies": {
-		"serve": "^14.2.0"
 	}
 }
