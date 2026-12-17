@@ -18,32 +18,32 @@
 	"contributes": {
 		"themes": [
 			{
-				"label": "Rosewood",
+				"label": "Rosewood Theme",
 				"uiTheme": "vs-dark",
 				"path": "./themes/rosewood-color-theme.json"
 			},
 			{
-				"label": "Spruce",
+				"label": "Rosewood Theme Spruce",
 				"uiTheme": "vs-dark",
 				"path": "./themes/spruce-color-theme.json"
 			},
 			{
-				"label": "Mahogany",
+				"label": "Rosewood Theme Mahogany",
 				"uiTheme": "vs-dark",
 				"path": "./themes/mahogany-color-theme.json"
 			},
 			{
-				"label": "Aspen",
+				"label": "Rosewood Theme Aspen",
 				"uiTheme": "vs",
 				"path": "./themes/aspen-color-theme.json"
 			},
 			{
-				"label": "Birch",
+				"label": "Rosewood Theme Birch",
 				"uiTheme": "vs",
 				"path": "./themes/birch-color-theme.json"
 			},
 			{
-				"label": "Maple",
+				"label": "Rosewood Theme Maple",
 				"uiTheme": "vs",
 				"path": "./themes/maple-color-theme.json"
 			}
