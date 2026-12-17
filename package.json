@@ -19,32 +19,38 @@
 	"contributes": {
 		"themes": [
 			{
-				"label": "Rosewood",
+				"id": "Rosewood",
+				"label": "Dark · Rosewood",
 				"uiTheme": "vs-dark",
 				"path": "./themes/rosewood-color-theme.json"
 			},
 			{
-				"label": "Rosewood Spruce",
+				"id": "Rosewood Spruce",
+				"label": "Dark · Rosewood Spruce",
 				"uiTheme": "vs-dark",
 				"path": "./themes/spruce-color-theme.json"
 			},
 			{
-				"label": "Rosewood Mahogany",
+				"id": "Rosewood Mahogany",
+				"label": "Dark · Rosewood Mahogany",
 				"uiTheme": "vs-dark",
 				"path": "./themes/mahogany-color-theme.json"
 			},
 			{
-				"label": "Rosewood Aspen",
+				"id": "Rosewood Aspen",
+				"label": "Light · Rosewood Aspen",
 				"uiTheme": "vs",
 				"path": "./themes/aspen-color-theme.json"
 			},
 			{
-				"label": "Rosewood Birch",
+				"id": "Rosewood Birch",
+				"label": "Light · Rosewood Birch",
 				"uiTheme": "vs",
 				"path": "./themes/birch-color-theme.json"
 			},
 			{
-				"label": "Rosewood Maple",
+				"id": "Rosewood Maple",
+				"label": "Light · Rosewood Maple",
 				"uiTheme": "vs",
 				"path": "./themes/maple-color-theme.json"
 			}
