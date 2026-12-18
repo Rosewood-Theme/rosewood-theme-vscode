@@ -744,12 +744,12 @@
     {
       "scope": ["variable.parameter"],
       "settings": {
-        "foreground": "#fdd1af"
+        "foreground": "#fad09e"
       }
     }
   ],
   "semanticTokenColors": {
-    "parameter": "#fdd1af",
+    "parameter": "#fad09e",
     "property": "#e2f3eb",
     "enumMember": "#d66c5c",
     "variable.readonly": "#d66c5c",
