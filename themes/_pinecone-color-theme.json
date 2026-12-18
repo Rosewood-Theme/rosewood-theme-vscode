@@ -127,26 +127,30 @@
     "editor.wordHighlightBorder": "$transparent",
     "editor.wordHighlightStrongBackground": "$highlightMed",
     "editor.wordHighlightStrongBorder": "$highlightMed",
-    "editorBracketHighlight.foreground1": "$error/50",
-    "editorBracketHighlight.foreground2": "$keyword/50",
-    "editorBracketHighlight.foreground3": "$constant/50",
-    "editorBracketHighlight.foreground4": "$class/50",
-    "editorBracketHighlight.foreground5": "$function/50",
-    "editorBracketHighlight.foreground6": "",
+    // Nesting depth reads as a fade of $keyword (the existing punctuation/brace
+    // hue), not a cycle through unrelated roles — a bracket pair's color
+    // should never need its own entry in the role legend.
+    "editorBracketHighlight.foreground1": "$keyword/80",
+    "editorBracketHighlight.foreground2": "$keyword/70",
+    "editorBracketHighlight.foreground3": "$keyword/50",
+    "editorBracketHighlight.foreground4": "$keyword/30",
+    "editorBracketHighlight.foreground5": "$keyword/20",
+    "editorBracketHighlight.foreground6": "$keyword/15",
+    "editorBracketHighlight.unexpectedBracket.foreground": "$error",
     "editorBracketMatch.background": "$transparent",
     "editorBracketMatch.border": "$subtle",
-    "editorBracketPairGuide.activeBackground1": "$keyword",
-    "editorBracketPairGuide.activeBackground2": "$function",
-    "editorBracketPairGuide.activeBackground3": "$class",
-    "editorBracketPairGuide.activeBackground4": "$constant",
-    "editorBracketPairGuide.activeBackground5": "$error",
-    "editorBracketPairGuide.activeBackground6": "",
-    "editorBracketPairGuide.background1": "$keyword/50",
-    "editorBracketPairGuide.background2": "$function/50",
-    "editorBracketPairGuide.background3": "$class/50",
-    "editorBracketPairGuide.background4": "$constant/50",
-    "editorBracketPairGuide.background5": "$error/50",
-    "editorBracketPairGuide.background6": "",
+    "editorBracketPairGuide.activeBackground1": "$keyword/80",
+    "editorBracketPairGuide.activeBackground2": "$keyword/70",
+    "editorBracketPairGuide.activeBackground3": "$keyword/50",
+    "editorBracketPairGuide.activeBackground4": "$keyword/30",
+    "editorBracketPairGuide.activeBackground5": "$keyword/20",
+    "editorBracketPairGuide.activeBackground6": "$keyword/15",
+    "editorBracketPairGuide.background1": "$keyword/15",
+    "editorBracketPairGuide.background2": "$keyword/15",
+    "editorBracketPairGuide.background3": "$keyword/15",
+    "editorBracketPairGuide.background4": "$keyword/15",
+    "editorBracketPairGuide.background5": "$keyword/15",
+    "editorBracketPairGuide.background6": "$keyword/15",
     "editorCodeLens.foreground": "$primary",
     "editorCursor.background": "$text",
     "editorCursor.foreground": "$muted",
@@ -648,7 +652,6 @@
     "editorActionList.focusBackground": "",
     "editorActionList.focusForeground": "",
     "editorActionList.foreground": "",
-    "editorBracketHighlight.unexpectedBracket.foreground": "",
     "editorCommentsWidget.rangeActiveBackground": "",
     "editorCommentsWidget.rangeActiveBorder": "",
     "editorCommentsWidget.rangeBackground": "",
@@ -1154,6 +1157,51 @@
     }
   ],
   "semanticTokenColors": {
-    "parameter": "$parameter"
+    "parameter": "$parameter",
+
+    // Class fields/attributes read as "belonging to an instance of this
+    // class" — a semantic-only distinction a real language server can make
+    // reliably (unlike tokenColors' this.length-style false positives,
+    // which is why ordinary property access stays plain $text there; see
+    // variable.other.object/.property above). Same tint as this/self.
+    "property": "$classLight",
+
+    // Enum members and readonly fields/variables read as constant-like in
+    // every target language below (TS/JS, Python, Java, C/C++, Rust) —
+    // without a rule here they fall back to VS Code's generic
+    // "variable.other"/"variable.other.property" scope-map entries (plain
+    // $text), losing the readonly/enum distinction entirely. More specific
+    // than the plain "property" rule above, so readonly fields still win.
+    "enumMember": "$constant",
+    "variable.readonly": "$constant",
+    "property.readonly": "$constant",
+
+    // VS Code's built-in semantic-token-to-scope fallback table (used when
+    // a theme has no explicit rule) has no entry at all for these two —
+    // pin them rather than leave the result to whatever the active
+    // grammar happens to scope them as.
+    "typeParameter": "$class",
+    "decorator": "$class",
+
+    // Pylance (Python) and rust-analyzer (Rust) emit these as
+    // server-specific semantic token names outside VS Code's standard set,
+    // so nothing above covers them. Mirror the existing TextMate
+    // conventions: self/cls read as "an instance of this class" (see
+    // variable.language.this/self above), and builtins read as $keyword
+    // (see support.function.builtin above).
+    "selfParameter": {
+      "foreground": "$classLight",
+      "fontStyle": "italic"
+    },
+    "clsParameter": {
+      "foreground": "$classLight",
+      "fontStyle": "italic"
+    },
+    "selfKeyword": {
+      "foreground": "$classLight",
+      "fontStyle": "italic"
+    },
+    "intrinsic": "$keyword",
+    "builtinType": "$keyword"
   }
 }
