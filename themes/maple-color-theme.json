@@ -579,7 +579,7 @@
     {
       "scope": ["variable.language.this", "variable.language.special.self"],
       "settings": {
-        "foreground": "#437c75",
+        "foreground": "#193a31",
         "fontStyle": "italic"
       }
     },
@@ -744,28 +744,28 @@
     {
       "scope": ["variable.parameter"],
       "settings": {
-        "foreground": "#519054"
+        "foreground": "#194c32"
       }
     }
   ],
   "semanticTokenColors": {
-    "parameter": "#519054",
-    "property": "#437c75",
+    "parameter": "#194c32",
+    "property": "#193a31",
     "enumMember": "#996900",
     "variable.readonly": "#996900",
     "property.readonly": "#996900",
     "typeParameter": "#005247",
     "decorator": "#005247",
     "selfParameter": {
-      "foreground": "#437c75",
+      "foreground": "#193a31",
       "fontStyle": "italic"
     },
     "clsParameter": {
-      "foreground": "#437c75",
+      "foreground": "#193a31",
       "fontStyle": "italic"
     },
     "selfKeyword": {
-      "foreground": "#437c75",
+      "foreground": "#193a31",
       "fontStyle": "italic"
     },
     "intrinsic": "#99493d",
